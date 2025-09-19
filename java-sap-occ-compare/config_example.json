@@ -1,0 +1,30 @@
+{
+  "environment_a": {
+    "name": "Development",
+    "base_url": "https://dev-instance.api.commercecloud.sap/rest/v2/electronics-spa",
+    "auth_url": "https://dev-instance.api.commercecloud.sap/authorizationserver/oauth/token",
+    "client_id": "your-client-id-for-dev",
+    "client_secret": "your-client-secret-for-dev"
+  },
+  "environment_b": {
+    "name": "Production",
+    "base_url": "https://prod-instance.api.commercecloud.sap/rest/v2/electronics-spa",
+    "auth_url": "https://prod-instance.api.commercecloud.sap/authorizationserver/oauth/token",
+    "client_id": "your-client-id-for-prod",
+    "client_secret": "your-client-secret-for-prod"
+  },
+  "endpoints": [
+    "products/1234",
+    "products/5678",
+    "categories/electronics",
+    "carts/current"
+  ],
+  "ignore_fields": [
+    "modifiedTime",
+    "url",
+    "images.url",
+    "creationTime",
+    "uuid"
+  ],
+  "output_file": "differences.json"
+}
